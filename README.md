@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://gamma-judy-dry-president.trycloudflare.com](https://gamma-judy-dry-president.trycloudflare.com)
-**Cloudflare fallback:** [https://gamma-judy-dry-president.trycloudflare.com](https://gamma-judy-dry-president.trycloudflare.com)
+**Live URL:** [https://discovery-speaks-suse-richard.trycloudflare.com](https://discovery-speaks-suse-richard.trycloudflare.com)
+**Cloudflare fallback:** [https://discovery-speaks-suse-richard.trycloudflare.com](https://discovery-speaks-suse-richard.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
