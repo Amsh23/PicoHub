@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://discovery-speaks-suse-richard.trycloudflare.com](https://discovery-speaks-suse-richard.trycloudflare.com)
-**Cloudflare fallback:** [https://discovery-speaks-suse-richard.trycloudflare.com](https://discovery-speaks-suse-richard.trycloudflare.com)
+**Live URL:** [https://deluxe-collectibles-teacher-embassy.trycloudflare.com](https://deluxe-collectibles-teacher-embassy.trycloudflare.com)
+**Cloudflare fallback:** [https://deluxe-collectibles-teacher-embassy.trycloudflare.com](https://deluxe-collectibles-teacher-embassy.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
