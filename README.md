@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://charter-boots-remove-continuously.trycloudflare.com](https://charter-boots-remove-continuously.trycloudflare.com)
-**Cloudflare fallback:** [https://charter-boots-remove-continuously.trycloudflare.com](https://charter-boots-remove-continuously.trycloudflare.com)
+**Live URL:** [https://boot-exclude-rather-shelter.trycloudflare.com](https://boot-exclude-rather-shelter.trycloudflare.com)
+**Cloudflare fallback:** [https://boot-exclude-rather-shelter.trycloudflare.com](https://boot-exclude-rather-shelter.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
