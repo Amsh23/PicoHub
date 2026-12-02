@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://prisoner-operating-decor-pending.trycloudflare.com](https://prisoner-operating-decor-pending.trycloudflare.com)
-**Cloudflare fallback:** [https://prisoner-operating-decor-pending.trycloudflare.com](https://prisoner-operating-decor-pending.trycloudflare.com)
+**Live URL:** [https://suzuki-blues-limousines-korean.trycloudflare.com](https://suzuki-blues-limousines-korean.trycloudflare.com)
+**Cloudflare fallback:** [https://suzuki-blues-limousines-korean.trycloudflare.com](https://suzuki-blues-limousines-korean.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
