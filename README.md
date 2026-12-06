@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://lawyers-goto-barrel-heritage.trycloudflare.com](https://lawyers-goto-barrel-heritage.trycloudflare.com)
-**Cloudflare fallback:** [https://lawyers-goto-barrel-heritage.trycloudflare.com](https://lawyers-goto-barrel-heritage.trycloudflare.com)
+**Live URL:** [https://strengths-budgets-clubs-now.trycloudflare.com](https://strengths-budgets-clubs-now.trycloudflare.com)
+**Cloudflare fallback:** [https://strengths-budgets-clubs-now.trycloudflare.com](https://strengths-budgets-clubs-now.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
