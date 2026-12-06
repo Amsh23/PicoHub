@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://sweet-address-pushing-stack.trycloudflare.com](https://sweet-address-pushing-stack.trycloudflare.com)
-**Cloudflare fallback:** [https://sweet-address-pushing-stack.trycloudflare.com](https://sweet-address-pushing-stack.trycloudflare.com)
+**Live URL:** [https://baghdad-governments-admit-handed.trycloudflare.com](https://baghdad-governments-admit-handed.trycloudflare.com)
+**Cloudflare fallback:** [https://baghdad-governments-admit-handed.trycloudflare.com](https://baghdad-governments-admit-handed.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
