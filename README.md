@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://baghdad-governments-admit-handed.trycloudflare.com](https://baghdad-governments-admit-handed.trycloudflare.com)
-**Cloudflare fallback:** [https://baghdad-governments-admit-handed.trycloudflare.com](https://baghdad-governments-admit-handed.trycloudflare.com)
+**Live URL:** [https://rendering-classical-armor-consulting.trycloudflare.com](https://rendering-classical-armor-consulting.trycloudflare.com)
+**Cloudflare fallback:** [https://rendering-classical-armor-consulting.trycloudflare.com](https://rendering-classical-armor-consulting.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
