@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://rendering-classical-armor-consulting.trycloudflare.com](https://rendering-classical-armor-consulting.trycloudflare.com)
-**Cloudflare fallback:** [https://rendering-classical-armor-consulting.trycloudflare.com](https://rendering-classical-armor-consulting.trycloudflare.com)
+**Live URL:** [https://rica-pvc-doors-lived.trycloudflare.com](https://rica-pvc-doors-lived.trycloudflare.com)
+**Cloudflare fallback:** [https://rica-pvc-doors-lived.trycloudflare.com](https://rica-pvc-doors-lived.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
