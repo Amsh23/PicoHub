@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://hosts-workout-groups-plants.trycloudflare.com](https://hosts-workout-groups-plants.trycloudflare.com)
-**Cloudflare fallback:** [https://hosts-workout-groups-plants.trycloudflare.com](https://hosts-workout-groups-plants.trycloudflare.com)
+**Live URL:** [https://medication-instead-forge-sherman.trycloudflare.com](https://medication-instead-forge-sherman.trycloudflare.com)
+**Cloudflare fallback:** [https://medication-instead-forge-sherman.trycloudflare.com](https://medication-instead-forge-sherman.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
