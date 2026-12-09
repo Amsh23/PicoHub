@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://medication-instead-forge-sherman.trycloudflare.com](https://medication-instead-forge-sherman.trycloudflare.com)
-**Cloudflare fallback:** [https://medication-instead-forge-sherman.trycloudflare.com](https://medication-instead-forge-sherman.trycloudflare.com)
+**Live URL:** [https://drill-depend-goat-avi.trycloudflare.com](https://drill-depend-goat-avi.trycloudflare.com)
+**Cloudflare fallback:** [https://drill-depend-goat-avi.trycloudflare.com](https://drill-depend-goat-avi.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
