@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://drill-depend-goat-avi.trycloudflare.com](https://drill-depend-goat-avi.trycloudflare.com)
-**Cloudflare fallback:** [https://drill-depend-goat-avi.trycloudflare.com](https://drill-depend-goat-avi.trycloudflare.com)
+**Live URL:** [https://defined-cbs-consent-instructional.trycloudflare.com](https://defined-cbs-consent-instructional.trycloudflare.com)
+**Cloudflare fallback:** [https://defined-cbs-consent-instructional.trycloudflare.com](https://defined-cbs-consent-instructional.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
