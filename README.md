@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://defined-cbs-consent-instructional.trycloudflare.com](https://defined-cbs-consent-instructional.trycloudflare.com)
-**Cloudflare fallback:** [https://defined-cbs-consent-instructional.trycloudflare.com](https://defined-cbs-consent-instructional.trycloudflare.com)
+**Live URL:** [https://shaped-nylon-shop-makes.trycloudflare.com](https://shaped-nylon-shop-makes.trycloudflare.com)
+**Cloudflare fallback:** [https://shaped-nylon-shop-makes.trycloudflare.com](https://shaped-nylon-shop-makes.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
