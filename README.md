@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://quarter-treasury-lighter-texts.trycloudflare.com](https://quarter-treasury-lighter-texts.trycloudflare.com)
-**Cloudflare fallback:** [https://quarter-treasury-lighter-texts.trycloudflare.com](https://quarter-treasury-lighter-texts.trycloudflare.com)
+**Live URL:** [https://instructional-preserve-major-humans.trycloudflare.com](https://instructional-preserve-major-humans.trycloudflare.com)
+**Cloudflare fallback:** [https://instructional-preserve-major-humans.trycloudflare.com](https://instructional-preserve-major-humans.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
