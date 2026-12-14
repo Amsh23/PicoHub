@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://instructional-preserve-major-humans.trycloudflare.com](https://instructional-preserve-major-humans.trycloudflare.com)
-**Cloudflare fallback:** [https://instructional-preserve-major-humans.trycloudflare.com](https://instructional-preserve-major-humans.trycloudflare.com)
+**Live URL:** [https://nelson-cooperative-agriculture-illustrated.trycloudflare.com](https://nelson-cooperative-agriculture-illustrated.trycloudflare.com)
+**Cloudflare fallback:** [https://nelson-cooperative-agriculture-illustrated.trycloudflare.com](https://nelson-cooperative-agriculture-illustrated.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
