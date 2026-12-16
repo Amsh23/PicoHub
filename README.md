@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://teams-genome-posters-fuzzy.trycloudflare.com](https://teams-genome-posters-fuzzy.trycloudflare.com)
-**Cloudflare fallback:** [https://teams-genome-posters-fuzzy.trycloudflare.com](https://teams-genome-posters-fuzzy.trycloudflare.com)
+**Live URL:** [https://visual-ala-bosnia-cart.trycloudflare.com](https://visual-ala-bosnia-cart.trycloudflare.com)
+**Cloudflare fallback:** [https://visual-ala-bosnia-cart.trycloudflare.com](https://visual-ala-bosnia-cart.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
