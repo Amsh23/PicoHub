@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://songs-departmental-hampton-higher.trycloudflare.com](https://songs-departmental-hampton-higher.trycloudflare.com)
-**Cloudflare fallback:** [https://songs-departmental-hampton-higher.trycloudflare.com](https://songs-departmental-hampton-higher.trycloudflare.com)
+**Live URL:** [https://realistic-residents-beyond-requires.trycloudflare.com](https://realistic-residents-beyond-requires.trycloudflare.com)
+**Cloudflare fallback:** [https://realistic-residents-beyond-requires.trycloudflare.com](https://realistic-residents-beyond-requires.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
