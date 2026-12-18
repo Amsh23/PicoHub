@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://realistic-residents-beyond-requires.trycloudflare.com](https://realistic-residents-beyond-requires.trycloudflare.com)
-**Cloudflare fallback:** [https://realistic-residents-beyond-requires.trycloudflare.com](https://realistic-residents-beyond-requires.trycloudflare.com)
+**Live URL:** [https://vincent-genre-harmony-alternatives.trycloudflare.com](https://vincent-genre-harmony-alternatives.trycloudflare.com)
+**Cloudflare fallback:** [https://vincent-genre-harmony-alternatives.trycloudflare.com](https://vincent-genre-harmony-alternatives.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
