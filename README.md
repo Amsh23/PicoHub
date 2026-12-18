@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://vincent-genre-harmony-alternatives.trycloudflare.com](https://vincent-genre-harmony-alternatives.trycloudflare.com)
-**Cloudflare fallback:** [https://vincent-genre-harmony-alternatives.trycloudflare.com](https://vincent-genre-harmony-alternatives.trycloudflare.com)
+**Live URL:** [https://dean-easier-britney-attempted.trycloudflare.com](https://dean-easier-britney-attempted.trycloudflare.com)
+**Cloudflare fallback:** [https://dean-easier-britney-attempted.trycloudflare.com](https://dean-easier-britney-attempted.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
