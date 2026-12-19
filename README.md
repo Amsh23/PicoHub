@@ -4,8 +4,8 @@
 
 ## Live service / سرویس آنلاین
 
-**Live URL:** [https://musician-charles-vacancies-roberts.trycloudflare.com](https://musician-charles-vacancies-roberts.trycloudflare.com)
-**Cloudflare fallback:** [https://musician-charles-vacancies-roberts.trycloudflare.com](https://musician-charles-vacancies-roberts.trycloudflare.com)
+**Live URL:** [https://grew-viewed-focuses-alike.trycloudflare.com](https://grew-viewed-focuses-alike.trycloudflare.com)
+**Cloudflare fallback:** [https://grew-viewed-focuses-alike.trycloudflare.com](https://grew-viewed-focuses-alike.trycloudflare.com)
 **Localet URL:** _Relay not reachable from this GitHub-hosted runner; see the workflow diagnostics._
 
 **Tunnel:** Cloudflare Quick Tunnel (fallback)
